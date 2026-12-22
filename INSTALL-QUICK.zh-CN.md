@@ -14,7 +14,7 @@
 
 ## 3 · 选择要下载的文件
 
-打开 [GitHub Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases)，展开最新发布版（目前为 `v0.11.0`）的 **Assets**，从同一发布版下载所需文件：
+打开 [GitHub Releases](https://github.com/Venompool888/wicked-unbound/releases)，展开最新发布版（目前为 `v0.11.0`）的 **Assets**，从同一发布版下载所需文件：
 
 | 文件 | 用途 |
 |---|---|

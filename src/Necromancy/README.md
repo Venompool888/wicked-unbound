@@ -2,7 +2,7 @@
 
 [English](../../docs/necromancy.md) · [快速安装](../../INSTALL-QUICK.zh-CN.md)
 
-`NRFWNecromancy.dll` 是独立插件，不需要试炼核心。只支持 Steam 公测分支（`public`）Build 22928553；已验证的加载器为 MelonLoader 0.7.3。[GitHub Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases) 上可下载的版本是 **0.26.4**（`v0.11.0`）；此页也标出 **0.27.1** 和 **0.27.2** 中尚未发布的改动。
+`NRFWNecromancy.dll` 是独立插件，不需要试炼核心。只支持 Steam 公测分支（`public`）Build 22928553；已验证的加载器为 MelonLoader 0.7.3。[GitHub Releases](https://github.com/Venompool888/wicked-unbound/releases) 上可下载的版本是 **0.26.4**（`v0.11.0`）；此页也标出 **0.27.1** 和 **0.27.2** 中尚未发布的改动。
 
 ## 获取符文与法典
 

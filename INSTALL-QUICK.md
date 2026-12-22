@@ -14,7 +14,7 @@ In Steam Library, right-click the game → **Properties → Installed Files** an
 
 ## 3 · Choose what to download
 
-Open [GitHub Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases) and expand **Assets** on the latest published release (currently `v0.11.0`). Download the files you want from that release:
+Open [GitHub Releases](https://github.com/Venompool888/wicked-unbound/releases) and expand **Assets** on the latest published release (currently `v0.11.0`). Download the files you want from that release:
 
 | File | What it's for |
 |---|---|

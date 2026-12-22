@@ -15,7 +15,7 @@
 | 处理公开线联机门控、存档风险与挖掘线隔离自检 | [联机安全、存档保护与双线隔离](coop-and-saves.md) | `IsOffline` 门禁、跨会话残余清理、挖掘模式 `pending/ready/failed` 状态机 |
 | 还原未放出敌人、多 Boss 协同、试炼房间与推进流程 | [敌人、Boss AI 与试炼体系](boss-and-trials.md) | `blocked_actions` 剥离兜底、双血条预加载、`RmCurve` 飞出延时晋升碰撞体 |
 | 做投射物追踪/贴地、多骨骼软物理武器或演播室动作管线 | [武器、投射物与演播室管线](weapons-projectiles-and-studio.md) | 绕身出射分离、地形抬升、11/32 骨物理、CerimStudio 整数帧窗口 |
-| 设计玩家近战普攻、蓄力、招架、下落与手感验收（挖掘线） | [玩家动作知识库（`excavation`）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/actions/README.md) | 输入排队、起手交付、费用回退、时钟重定时、承重脚与握持间隙量测 |
+| 设计玩家近战普攻、蓄力、招架、下落与手感验收（挖掘线） | [玩家动作知识库（`excavation`）](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/actions/README.md) | 输入排队、起手交付、费用回退、时钟重定时、承重脚与握持间隙量测 |
 | 应对游戏版本升级、核对双线文档漂移或回填试玩待验项 | [知识库维护与版本漂移复核](maintenance-and-drift.md) | 升级构建复核顺序、跨线文档同步触发条件与待实机验证总表 |
 
 ## 按症状快速排查
@@ -29,10 +29,10 @@
 | 退回主菜单二次进图被弹回，`TargetAssetNotFound` 或 `has invalid rarity!` | [跨会话重入与悬空引用](quantum-and-assets.md#session-reentry) | 静态资产残留了上一局的 `DynamicExplicit` GUID，或未按 `UniqueItemConfig` 写稀有度 |
 | 写 `ArmamentActionSelectionSetNew` 后世界加载报 `OverflowException` | [值类型映射 ABI 陷阱](il2cpp-and-hooks.md#enum-map-abi) | 托管 `set_Item` 传入了装箱指针而非 8 字节结构体载荷；必须走 `SelectionMapWriter` |
 | 换装/代理骨骼销毁后近战命中必崩或角色滞留 T-Pose | [骨骼、布料与 GibSystem](quantum-and-assets.md#rig-cloth-gib) | `GibSystem.m_allBones` 残留已销毁变换，或改完网格未设 `AlwaysAnimate` 与刷新可见性缓存 |
-| 玩家动作多按没反应、蓄力跳变、滑步或断连 | [动作症状表（`excavation`）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/actions/README.md) | 区分 `QueuedPluginIndex` 单槽、起手 `Windup` 边沿、时钟倍率与根轨替换 |
+| 玩家动作多按没反应、蓄力跳变、滑步或断连 | [动作症状表（`excavation`）](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/actions/README.md) | 区分 `QueuedPluginIndex` 单槽、起手 `Windup` 边沿、时钟倍率与根轨替换 |
 
 ## 仓库配套索引
 
-- **玩家功能与版本百科**：[公开版改动详表](../wiki/public-line.md) · [挖掘版改动详表](../wiki/excavation-line.md) · [挖掘线主干说明（`excavation`）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/EXCAVATION-BRANCH.md)
+- **玩家功能与版本百科**：[公开版改动详表](../wiki/public-line.md) · [挖掘版改动详表](../wiki/excavation-line.md) · [挖掘线主干说明（`excavation`）](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/EXCAVATION-BRANCH.md)
 - **研发流程与工具链**：[AGENTS.md](../../AGENTS.md) · [开发流程](../DEVELOPMENT-PROCESS.md) · [协调工作流与审查红旗](../WORKFLOW-TOOLS.md) · [ActionTable 离线导出](../../tools/ActionTable/README.md)
 - **专项历史研究**：[第三试炼还原档案](../../research/third-trial/README.md) · [死灵随从导航静默分析](../../research/necromancy/teleport-navdata-static-notes.md)

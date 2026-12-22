@@ -1,10 +1,10 @@
-# No live gh: both paginated listing calls and creation are simulated.
+﻿# No live gh: both paginated listing calls and creation are simulated.
 $ErrorActionPreference = 'Stop'
 $oldAppData = $env:LOCALAPPDATA
 $env:LOCALAPPDATA = Join-Path ([IO.Path]::GetTempPath()) ('nrfw-ticket-' + [guid]::NewGuid())
 $script = Join-Path $PSScriptRoot '../tools/new-ticket.ps1'
 $lockPath = Join-Path $env:LOCALAPPDATA 'NRFW/locks/new-ticket.lock'
-$url = 'https://github.com/Venompool888/nrfw-second-crucible-unlock/issues/123'
+$url = 'https://github.com/Venompool888/wicked-unbound/issues/123'
 function gh {
     try { [IO.File]::OpenRead($lockPath).Dispose(); throw 'gh called without exclusive lock' } catch [IO.IOException] { }
     $global:LASTEXITCODE = 0

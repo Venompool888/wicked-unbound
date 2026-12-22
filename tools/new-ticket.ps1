@@ -1,4 +1,4 @@
-#Requires -Version 7.0
+﻿#Requires -Version 7.0
 [CmdletBinding()]
 param(
     [Parameter(Mandatory)][string]$Title,
@@ -7,7 +7,7 @@ param(
     [Parameter(Mandatory)][string]$BodyFile
 )
 $ErrorActionPreference = 'Stop'
-$repo = 'Venompool888/nrfw-second-crucible-unlock'
+$repo = 'Venompool888/wicked-unbound'
 function Get-TicketNumbers {
     # The issues endpoint includes PRs; filter them out before scanning every page.
     $rows = & gh api --paginate "repos/$repo/issues?state=all&per_page=100" --jq '.[] | select(.pull_request == null) | {number,title} | @json'

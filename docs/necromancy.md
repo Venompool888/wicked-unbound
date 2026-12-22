@@ -2,7 +2,7 @@
 
 [简体中文](../src/Necromancy/README.md) · [Quick install](../INSTALL-QUICK.md)
 
-`NRFWNecromancy.dll` is a standalone plugin and does not need the Crucible core. Only Steam public Build 22928553 is supported; MelonLoader 0.7.3 is the verified loader. The downloadable version on [GitHub Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases) is **0.26.4** (`v0.11.0`). This guide also labels unreleased changes in **0.27.1** and **0.27.2**.
+`NRFWNecromancy.dll` is a standalone plugin and does not need the Crucible core. Only Steam public Build 22928553 is supported; MelonLoader 0.7.3 is the verified loader. The downloadable version on [GitHub Releases](https://github.com/Venompool888/wicked-unbound/releases) is **0.26.4** (`v0.11.0`). This guide also labels unreleased changes in **0.27.1** and **0.27.2**.
 
 ## Getting runes and the Codex
 

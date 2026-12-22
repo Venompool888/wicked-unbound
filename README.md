@@ -1,6 +1,6 @@
-# NRFW restoration mods for No Rest for the Wicked: Second Crucible, Necromancy and the excavation line
+# Wicked Unbound — NRFW restoration & expansion mods for No Rest for the Wicked
 
-[简体中文](README.zh-CN.md) · [Quick install](INSTALL-QUICK.md) · [Downloads (Releases)](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108) · [Version history](CHANGELOG.md)
+[简体中文](README.zh-CN.md) · [Quick install](INSTALL-QUICK.md) · [Downloads (Releases)](https://github.com/Venompool888/wicked-unbound/releases) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108) · [Version history](CHANGELOG.md)
 
 Unofficial MelonLoader mods for No Rest for the Wicked. Unlock the Second Crucible and repair its encounters, play the Third and Fourth Crucibles, and use cut content such as the Necromancer, an Echo Knight blink combo and the Spectre invisibility rune. A separate maintainer-only "excavation" line digs out even more unreleased weapons, items and systems.
 
@@ -25,9 +25,9 @@ The repository doesn't use a GitHub Wiki, so this page works as the wiki's front
 
 ## Download and install
 
-**[GitHub Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases)** · **[Step-by-step install guide](INSTALL-QUICK.md)**
+**[GitHub Releases](https://github.com/Venompool888/wicked-unbound/releases)** · **[Step-by-step install guide](INSTALL-QUICK.md)**
 
-The latest download is **[`v0.11.0`](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/tag/v0.11.0)**: Crucible Unlock 0.11.0, Necromancy 0.26.4 and Bowgun Audio Sync 0.3.3. The quick install guide shows how to check your Build ID, install MelonLoader, choose the DLLs and put them in `Mods`. You don't need to edit any settings to get started.
+The latest download is **[`v0.11.0`](https://github.com/Venompool888/wicked-unbound/releases/tag/v0.11.0)**: Crucible Unlock 0.11.0, Necromancy 0.26.4 and Bowgun Audio Sync 0.3.3. The quick install guide shows how to check your Build ID, install MelonLoader, choose the DLLs and put them in `Mods`. You don't need to edit any settings to get started.
 
 Newer builds on `main` (Crucible Unlock 0.12.4, Necromancy 0.27.7 and so on) and the newer plugins (Echo Combo, Spectre, Arsenal, Tie Shan Kao and Darak Dual Boss) are **not packaged in the release download yet**. See [Plugin versions](#plugin-versions). The excavation line has no download.
 
@@ -36,8 +36,8 @@ Newer builds on `main` (Crucible Unlock 0.12.4, Necromancy 0.27.7 and so on) and
 | | Public line | Excavation line |
 |---|---|---|
 | What it is | The playable release: co-op capable, polished, then released | The maintainer's sandbox for restoring and testing cut content |
-| Trunk | [`main`](https://github.com/Venompool888/nrfw-second-crucible-unlock/tree/main) | [`excavation`](https://github.com/Venompool888/nrfw-second-crucible-unlock/tree/excavation) |
-| How to get it | Download from [Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases) | No download; built from source into a separate game copy with the repo's tools |
+| Trunk | [`main`](https://github.com/Venompool888/wicked-unbound/tree/main) | [`excavation`](https://github.com/Venompool888/wicked-unbound/tree/excavation) |
+| How to get it | Download from [Releases](https://github.com/Venompool888/wicked-unbound/releases) | No download; built from source into a separate game copy with the repo's tools |
 | Multiplayer | Yes (same versions) | Forced offline |
 | Save | The game's normal save (Steam Cloud) | A separate save, copied once from the public save, never synced after that |
 | Plugins | 8 | 22 |
@@ -126,7 +126,7 @@ Launch once, quit and edit the existing section in `UserData/MelonPreferences.cf
 | [Excavation line details](docs/wiki/excavation-line.md) (Chinese) | What the 22 excavation plugins restore and which have no trigger right now |
 | [Necromancy guide](docs/necromancy.md) ([中文](src/Necromancy/README.md)) | How to get the runes and Codex, all settings, safe mode, advanced files |
 | [Version history](CHANGELOG.md) | Every public-line release |
-| [Excavation overview](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/EXCAVATION-BRANCH.md) · [excavation version history](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/CHANGELOG.md) | On the `excavation` trunk |
+| [Excavation overview](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/EXCAVATION-BRANCH.md) · [excavation version history](https://github.com/Venompool888/wicked-unbound/blob/excavation/CHANGELOG.md) | On the `excavation` trunk |
 | Gameplay videos | [YouTube](https://www.youtube.com/watch?v=Rw-hCcjvWss) · [Bilibili](https://www.bilibili.com/video/BV1zbHH6EEGx) |
 
 **Developers**
@@ -138,7 +138,7 @@ Launch once, quit and edit the existing section in `UserData/MelonPreferences.cf
 | [Tickets](docs/tickets/README.md) · [board](docs/tickets/BOARD.md) | How tickets are written and the live GitHub filters |
 | [Build guide](BUILD.md) | Building, local test installs, the excavation copy, rollback |
 | [Technical knowledge base](docs/kb/README.md) (Chinese) | Cross-line engineering KB: IL2CPP/hooks, Quantum/assets, co-op/saves, Boss/trials, weapons/projectiles and drift checks |
-| [Player action handbook (`excavation`)](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/actions/README.md) (Chinese) | Native player actions, input queueing, charge/grip feel, verification matrix |
+| [Player action handbook (`excavation`)](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/actions/README.md) (Chinese) | Native player actions, input queueing, charge/grip feel, verification matrix |
 | [Workflow tools](docs/WORKFLOW-TOOLS.md) (Chinese) | Coordinator tools and the review red-flag checklist |
 
 ## License

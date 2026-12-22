@@ -20,6 +20,8 @@ $prs = @(
     (New-TestPr 13 'main' 'T-090: unrelated' 'Refs https://github.com/foreign/repo/issues/2'),
     (New-TestPr 14 'main' 'T-090: unrelated' ('```text' + "`nRefs #2`n" + '```')),
     (New-TestPr 15 'main' 'T-090: tools' 'Refs #1'),
+    (New-TestPr 18 'main' 'T-090: tools renamed' 'Refs https://github.com/Venompool888/wicked-unbound/issues/1'),
+    (New-TestPr 19 'main' 'T-090: tools legacy' 'Refs https://github.com/Venompool888/nrfw-second-crucible-unlock/issues/1'),
     (New-TestPr 16 'excavation' 'T-001, T-002: plugin'),
     (New-TestPr 17 'excavation' 'other' '' 'x/T-002-fix')
 )
@@ -27,7 +29,7 @@ $snapshots = @(ConvertTo-NrfwTicketSnapshots -Issues $issues -PullRequests $prs)
 $public = $snapshots | Where-Object line -eq public
 $excavation = $snapshots | Where-Object line -eq excavation
 Assert-Snapshot (@($public.tickets).Count -eq 1) 'Incidental/quoted/foreign references must not imply delivery.'
-Assert-Snapshot (@($public.tickets[0].commits).Count -eq 2) 'Multiple direct deliveries must survive.'
+Assert-Snapshot (@($public.tickets[0].commits).Count -eq 4) 'Multiple direct deliveries (including new and legacy repo URLs) must survive.'
 Assert-Snapshot (@($excavation.tickets).Count -eq 2) 'Explicit owning line must be retained.'
 Assert-Snapshot (@($excavation.tickets[1].commits).Count -eq 2) 'Multi-ticket title and source branch must associate.'
 Assert-Snapshot ('custom-label' -in $public.tickets[0].labels) 'Custom labels must survive.'

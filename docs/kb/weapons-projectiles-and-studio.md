@@ -1,6 +1,6 @@
 # 武器、投射物追踪、多骨骼物理与演播室管线专题
 
-[← 知识库总索引](README.md) · [玩家动作知识库（`excavation`）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/actions/README.md)
+[← 知识库总索引](README.md) · [玩家动作知识库（`excavation`）](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/actions/README.md)
 
 本页汇总武器模组、投射物与回旋追踪、多骨骼软物理与重弩输入同步的设计经验，以及演播室（CerimStudio）离线动画验算口径。玩家近战普攻、蓄力、招架与下落的完整原生机制见 `excavation` 分支的 `docs/actions/`（投射物专题由挖掘线文档单补充至 `docs/actions/projectiles.md`）。
 

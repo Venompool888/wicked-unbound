@@ -3,7 +3,7 @@
 
 [b][size=4]简体中文[/size][/b]
 
-[b]安装前[/b]：只支持 Steam 公测分支（public）Build 22928553；其他版本不保证能用。MelonLoader 0.7.3 已验证。请先按[url=https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/main/INSTALL-QUICK.zh-CN.md]快装指南[/url]查 Build ID，再到 [url=https://github.com/Venompool888/nrfw-second-crucible-unlock/releases]GitHub Releases[/url] 展开最新发布版的 Assets。全新安装不用改配置。
+[b]安装前[/b]：只支持 Steam 公测分支（public）Build 22928553；其他版本不保证能用。MelonLoader 0.7.3 已验证。请先按[url=https://github.com/Venompool888/wicked-unbound/blob/main/INSTALL-QUICK.zh-CN.md]快装指南[/url]查 Build ID，再到 [url=https://github.com/Venompool888/wicked-unbound/releases]GitHub Releases[/url] 展开最新发布版的 Assets。全新安装不用改配置。
 
 [list]
 [*][b]CrucibleUnlock.dll[/b]：试炼核心，解锁第二试炼并修复遭遇战，另有第三试炼和第四试炼的背誓人专场。
@@ -17,7 +17,7 @@
 
 [b][size=4]English[/size][/b]
 
-[b]Before installing[/b]: Only Steam public Build 22928553 is supported. Other builds aren't guaranteed to work. MelonLoader 0.7.3 is verified. Check your Build ID using the [url=https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/main/INSTALL-QUICK.md]quick install guide[/url], then open Assets on the latest published release at [url=https://github.com/Venompool888/nrfw-second-crucible-unlock/releases]GitHub Releases[/url]. No config edits are needed for a fresh install.
+[b]Before installing[/b]: Only Steam public Build 22928553 is supported. Other builds aren't guaranteed to work. MelonLoader 0.7.3 is verified. Check your Build ID using the [url=https://github.com/Venompool888/wicked-unbound/blob/main/INSTALL-QUICK.md]quick install guide[/url], then open Assets on the latest published release at [url=https://github.com/Venompool888/wicked-unbound/releases]GitHub Releases[/url]. No config edits are needed for a fresh install.
 
 [list]
 [*][b]CrucibleUnlock.dll[/b]: Core mod. Unlocks the Second Crucible, fixes its encounters and adds the Third Crucible and the Fourth Crucible's Broken Vow fight.

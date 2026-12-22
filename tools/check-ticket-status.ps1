@@ -8,7 +8,7 @@ param([string]$FixturePath, [int]$IssueNumber=0, [int]$PullRequestNumber=0,
 $ErrorActionPreference='Stop'
 [Console]::OutputEncoding=[Text.Encoding]::UTF8
 function Read-TicketApi([string]$Endpoint) {
-    $raw=& gh api "repos/Venompool888/nrfw-second-crucible-unlock/$Endpoint" 2>$null
+    $raw=& gh api "repos/Venompool888/wicked-unbound/$Endpoint" 2>$null
     if ($LASTEXITCODE -ne 0) {
         throw 'GitHub read failed; audit incomplete.'
     }

@@ -12,7 +12,7 @@ $ErrorActionPreference = 'Stop'
 function Get-NrfwGitHubPages([string]$Endpoint) {
     $items = [Collections.Generic.List[object]]::new()
     for ($page = 1; ; $page++) {
-        $raw = & gh api "repos/Venompool888/nrfw-second-crucible-unlock/${Endpoint}&per_page=100&page=$page" 2>$null
+        $raw = & gh api "repos/Venompool888/wicked-unbound/${Endpoint}&per_page=100&page=$page" 2>$null
         if ($LASTEXITCODE -ne 0) {
             throw "GitHub download failed ($Endpoint page $page); previous snapshots retained."
         }

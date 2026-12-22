@@ -44,7 +44,7 @@ function ConvertFrom-NrfwLegacyBoardDeliveries {
             continue
         }
         $id = $Matches[1]
-        $delivery=[regex]::Replace($cells[$mergeColumn], '\[[^\]]*\]\((?!https://github\.com/Venompool888/nrfw-second-crucible-unlock/pull/\d+\))[^)]+\)', '')
+        $delivery=[regex]::Replace($cells[$mergeColumn], '\[[^\]]*\]\((?!https://github\.com/Venompool888/(?:wicked-unbound|nrfw-second-crucible-unlock)/pull/\d+\))[^)]+\)', '')
         foreach ($match in [regex]::Matches($delivery, '(?<![A-Za-z])PR\s+#(\d+)(?!\d)')) {
             $number = [int]$match.Groups[1].Value
             foreach ($pr in $PullRequests) {
@@ -172,7 +172,7 @@ function ConvertTo-NrfwTicketSnapshots {
                 foreach ($declaration in [regex]::Matches($body, '(?im)^\s*Refs\s+([^\r\n]+)$')) {
                     $refs = $declaration.Groups[1].Value
                     # An independent declaration, never a quoted example or a foreign repository reference.
-                    if ($refs -match '^(?:(?:#\d+|https://github\.com/Venompool888/nrfw-second-crucible-unlock/issues/\d+)[\s,;]*)+$' -and
+                    if ($refs -match '^(?:(?:#\d+|https://github\.com/Venompool888/(?:wicked-unbound|nrfw-second-crucible-unlock)/issues/\d+)[\s,;]*)+$' -and
                         $refs -match ('(?:#|/issues/)' + $issue.number + '(?!\d)')) { $declared = $true }
                 }
                 if ($primary -match $idPattern -or $branchTask -or $declared) {

@@ -1,6 +1,6 @@
-# 《恶意不息》NRFW 恢复 Mod：第二试炼、死灵法师与挖掘版
+# Wicked Unbound：《恶意不息》内容复原与扩展 Mod 合集
 
-[English](README.md) · [快速安装](INSTALL-QUICK.zh-CN.md) · [下载（Releases）](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108) · [版本记录](CHANGELOG.md)
+[English](README.md) · [快速安装](INSTALL-QUICK.zh-CN.md) · [下载（Releases）](https://github.com/Venompool888/wicked-unbound/releases) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108) · [版本记录](CHANGELOG.md)
 
 《No Rest for the Wicked》（恶意不息）的非官方 MelonLoader Mod 合集：解锁第二试炼并修好遭遇战，加上第三、第四试炼，恢复游戏里没放出的死灵法师玩法、回声骑士连招和幽灵术隐身；另有一条只给维护者试验用的「挖掘版」，把更多未放出的武器、物品和系统挖出来。
 
@@ -25,9 +25,9 @@
 
 ## 下载与安装
 
-**[GitHub Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases)** · **[分步安装指南](INSTALL-QUICK.zh-CN.md)**
+**[GitHub Releases](https://github.com/Venompool888/wicked-unbound/releases)** · **[分步安装指南](INSTALL-QUICK.zh-CN.md)**
 
-最新可下载版是 **[`v0.11.0`](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/tag/v0.11.0)**：试炼核心 0.11.0、死灵法师 0.26.4、弩枪组件 0.3.3。快装指南教你查 Build ID、装 MelonLoader、选 DLL、放进 `Mods` 文件夹；装好即可玩，不用先改配置。
+最新可下载版是 **[`v0.11.0`](https://github.com/Venompool888/wicked-unbound/releases/tag/v0.11.0)**：试炼核心 0.11.0、死灵法师 0.26.4、弩枪组件 0.3.3。快装指南教你查 Build ID、装 MelonLoader、选 DLL、放进 `Mods` 文件夹；装好即可玩，不用先改配置。
 
 主干上更新的版本（试炼核心 0.12.4、死灵 0.27.7 等）以及回声骑士连招、幽灵术、军械库与瘟疫之鞭、铁山靠、达拉克残肢双 Boss 等插件**还没有发布到打包下载版**，见[插件版本一览](#插件版本一览)。挖掘版没有下载包。
 
@@ -36,8 +36,8 @@
 | | 公开版（公开线） | 挖掘版（挖掘线） |
 |---|---|---|
 | 是什么 | 给大家玩的版本：可联机、打磨后发布 | 维护者的沙盒：恢复和试验游戏里没放出的内容 |
-| 主干分支 | [`main`](https://github.com/Venompool888/nrfw-second-crucible-unlock/tree/main) | [`excavation`](https://github.com/Venompool888/nrfw-second-crucible-unlock/tree/excavation) |
-| 怎么拿到 | [Releases](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases) 下载 | 无下载包，只能用仓库工具从源码装进一份独立游戏副本 |
+| 主干分支 | [`main`](https://github.com/Venompool888/wicked-unbound/tree/main) | [`excavation`](https://github.com/Venompool888/wicked-unbound/tree/excavation) |
+| 怎么拿到 | [Releases](https://github.com/Venompool888/wicked-unbound/releases) 下载 | 无下载包，只能用仓库工具从源码装进一份独立游戏副本 |
 | 联机 | 可以（须同版本） | 强制离线 |
 | 存档 | 游戏默认存档（Steam 云） | 独立存档，第一次从公开版复制，之后互不同步 |
 | 插件数 | 8 | 22 |
@@ -126,7 +126,7 @@
 | [挖掘版详表](docs/wiki/excavation-line.md) | 挖掘线 22 个插件挖出了什么、哪些现在没有入口 |
 | [死灵法师说明](src/Necromancy/README.md)（[English](docs/necromancy.md)） | 获取方式、全部设置、联机安全模式、高级文件 |
 | [版本记录](CHANGELOG.md) | 公开线每个版本的改动 |
-| [挖掘线说明](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/EXCAVATION-BRANCH.md) · [挖掘线版本记录](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/CHANGELOG.md) | 在 `excavation` 主干上 |
+| [挖掘线说明](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/EXCAVATION-BRANCH.md) · [挖掘线版本记录](https://github.com/Venompool888/wicked-unbound/blob/excavation/CHANGELOG.md) | 在 `excavation` 主干上 |
 | 实机演示 | [YouTube](https://www.youtube.com/watch?v=Rw-hCcjvWss) · [哔哩哔哩](https://www.bilibili.com/video/BV1zbHH6EEGx) |
 
 **开发者**
@@ -138,7 +138,7 @@
 | [工单说明](docs/tickets/README.md) · [看板](docs/tickets/BOARD.md) | 工单写法和 GitHub 实时筛选入口 |
 | [构建指南](BUILD.md) | 构建、本机测试安装、挖掘副本、回滚 |
 | [技术知识库](docs/kb/README.md) | 跨线底层机制与避坑：IL2CPP/钩子、Quantum/资产、联机存档、多 Boss/试炼、武器/投射物与版本漂移 |
-| [玩家动作知识库（`excavation`）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/actions/README.md) | 挖掘线原生玩家动作、输入排队、蓄力、手感验收与设计单 |
+| [玩家动作知识库（`excavation`）](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/actions/README.md) | 挖掘线原生玩家动作、输入排队、蓄力、手感验收与设计单 |
 | [协调工作流工具](docs/WORKFLOW-TOOLS.md) | 协调会话常用工具和审查红旗清单 |
 
 ## 许可

@@ -1,4 +1,4 @@
-#Requires -Version 7.0
+﻿#Requires -Version 7.0
 # T-122: finish a reviewed piece of work on a ticket branch: stage the usual source paths, commit,
 # privacy-scan everything that is about to become public, push, open the PR (or comment on the open one)
 # and move the issue label 进行中 -> 待合入. The ticket id comes from the branch name and the issue number
@@ -23,7 +23,7 @@ param(
     [string[]]$Trailer = @(),
     [string]$PrFooter = '',
     [string[]]$Paths = @('src', 'tests', 'tools', 'docs', 'research', 'verify-excavation.ps1', 'verify-local.ps1', 'BUILD.md'),
-    [string]$Repo = 'Venompool888/nrfw-second-crucible-unlock',
+    [string]$Repo = 'Venompool888/wicked-unbound',
     [switch]$NoPush,
     [switch]$AllowPrivacyHits
 )

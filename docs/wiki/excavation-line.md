@@ -1,13 +1,13 @@
 # 挖掘版相对官方公测版的改动（详表）
 
-[← 回到 README](../../README.zh-CN.md) · [公开版详表](public-line.md) · [挖掘线说明（`excavation` 主干）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/EXCAVATION-BRANCH.md) · [挖掘线版本记录](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/CHANGELOG.md)
+[← 回到 README](../../README.zh-CN.md) · [公开版详表](public-line.md) · [挖掘线说明（`excavation` 主干）](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/EXCAVATION-BRANCH.md) · [挖掘线版本记录](https://github.com/Venompool888/wicked-unbound/blob/excavation/CHANGELOG.md)
 
 本页按插件逐条列出**挖掘线**（`excavation` 主干）比官方公测版多了什么、改了什么。挖掘线是恢复游戏里未放出内容的沙盒，和公开线完全独立，**没有可下载的发布版**，只能由维护者用仓库工具从源码装进一份独立的游戏副本。
 
 - **对照基线**：官方 Steam 公测分支（`public`）**Build 22928553**，不装任何 Mod。
-- **核对时点**：`excavation` 提交 `2336fa9`（2026-12-16）。本页放在 `main` 上，是挖掘线的快照；挖掘线有新发布时需要同步更新。挖掘线自己的说明以 `excavation` 主干上的 [EXCAVATION-BRANCH.md](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/EXCAVATION-BRANCH.md) 为准。
+- **核对时点**：`excavation` 提交 `2336fa9`（2026-12-16）。本页放在 `main` 上，是挖掘线的快照；挖掘线有新发布时需要同步更新。挖掘线自己的说明以 `excavation` 主干上的 [EXCAVATION-BRANCH.md](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/EXCAVATION-BRANCH.md) 为准。
 - **状态标记**：「已验证」= 维护者实机试玩、日志核对通过；「待试玩验证」= 已合入挖掘主干，尚未实机核对；「已定版」= 在挖掘线 CHANGELOG 里定了纯版本号（挖掘线本身不对外发布）；「测试版」= 版本号还带 `-tNNN` 后缀，挖掘线上从未定版。工单文件里的「状态」行有不少没更新，实时阶段以 GitHub issue 标签为准。
-- **专题知识库**：底层技术与避坑见 [技术知识库](../kb/README.md)；玩家近战动作与手感验收见挖掘主干 [玩家动作知识库](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/excavation/docs/actions/README.md)。
+- **专题知识库**：底层技术与避坑见 [技术知识库](../kb/README.md)；玩家近战动作与手感验收见挖掘主干 [玩家动作知识库](https://github.com/Venompool888/wicked-unbound/blob/excavation/docs/actions/README.md)。
 
 ## 目录
 

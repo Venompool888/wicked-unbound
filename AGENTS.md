@@ -1,6 +1,6 @@
 # AGENTS.md：在本仓库工作的 AI 先读这页
 
-本仓库是《No Rest for the Wicked》的 MelonLoader 自研 mod（第二试炼解锁、死灵起尸、弩音同步等）和配套工具，公开仓库 `Venompool888/nrfw-second-crucible-unlock`。本页是摘要，完整规则见 [docs/DEVELOPMENT-PROCESS.md](docs/DEVELOPMENT-PROCESS.md)，有出入时以完整流程为准。
+本仓库是《No Rest for the Wicked》的 MelonLoader 自研 mod（第二试炼解锁、死灵起尸、弩音同步等）和配套工具，公开仓库 `Venompool888/wicked-unbound`。本页是摘要，完整规则见 [docs/DEVELOPMENT-PROCESS.md](docs/DEVELOPMENT-PROCESS.md)，有出入时以完整流程为准。
 
 ## 铁律
 

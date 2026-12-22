@@ -1,6 +1,6 @@
 # 铁山靠 · T-172
 
-[工单 #316](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues/316) 跟踪触发后角色身体、装备、衣物与同步音效的完整表现。`TieShanKao` 已纳入仓库解决方案（`NRFWMods.sln`）与公开线第 2 层门禁（`verify-local.ps1`、`TieShanKaoHookAudit`）。安装和试玩遵循仓库根目录的开发流程。
+[工单 #316](https://github.com/Venompool888/wicked-unbound/issues/316) 跟踪触发后角色身体、装备、衣物与同步音效的完整表现。`TieShanKao` 已纳入仓库解决方案（`NRFWMods.sln`）与公开线第 2 层门禁（`verify-local.ps1`、`TieShanKaoHookAudit`）。安装和试玩遵循仓库根目录的开发流程。
 
 ## 工作管线
 

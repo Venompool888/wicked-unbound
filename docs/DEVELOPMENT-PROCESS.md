@@ -33,7 +33,7 @@
 
 ### 1.1 先有工单再动工
 
-- 所有工作先建工单：GitHub issue（`Venompool888/nrfw-second-crucible-unlock`）加本地文件 `docs/tickets/T-xxx.md`，两边一一对应。一张工单只管一件事。
+- 所有工作先建工单：GitHub issue（`Venompool888/wicked-unbound`）加本地文件 `docs/tickets/T-xxx.md`，两边一一对应。一张工单只管一件事。
 - 类型：**feature**（玩家用得到的功能或规则）、**task**（几小时内能完成的具体工作，大 feature 先拆）、**bug**（写清在做什么、复现步骤、实际结果、期望结果、脱敏后的证据）。
 - 设计讨论、决定和决定的变更都写进工单进度记录，不只留在聊天里。
 
@@ -42,7 +42,7 @@
 编号全局唯一，两条线共用。建单前查 issue 里的最大 T 号，新号 = 最大号 + 1，建好马上提交工单文件：
 
 ```powershell
-gh issue list -R Venompool888/nrfw-second-crucible-unlock --state all --limit 1000 --json title --jq '.[].title' |
+gh issue list -R Venompool888/wicked-unbound --state all --limit 1000 --json title --jq '.[].title' |
   Select-String -Pattern 'T-(\d{3})' | ForEach-Object { [int]$_.Matches[0].Groups[1].Value } | Measure-Object -Maximum
 ```
 

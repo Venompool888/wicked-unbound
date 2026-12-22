@@ -1,4 +1,4 @@
-# Second Crucible for No Rest for the Wicked
+# Wicked Unbound (Excavation line) — No Rest for the Wicked
 
 [![阅读简体中文说明](media/language-zh-CN.svg)](README.zh-CN.md)
 
@@ -9,9 +9,9 @@ Unlock the **Second Crucible**, with encounter fixes and multiplayer support, pl
 
 ![Second Crucible: unlock and encounter fixes, Build 22928553](media/header.png)
 
-**[Download 0.11.0 core](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/CrucibleUnlock.dll)** · **[Download bowgun audio/input 0.3.3](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWBowgunAudioSync.dll)** · **[Download Necromancer 0.26.4](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWNecromancy.dll)** · [0.11.0 quick install](INSTALL-QUICK.md) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108)
+**[Download 0.11.0 core](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/CrucibleUnlock.dll)** · **[Download bowgun audio/input 0.3.3](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWBowgunAudioSync.dll)** · **[Download Necromancer 0.26.4](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWNecromancy.dll)** · [0.11.0 quick install](INSTALL-QUICK.md) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108)
 
-Latest stable release: core **`0.11.0`** and Necromancer **`0.26.4`** ([release notes](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/tag/v0.11.0)) · Supported game: **Steam public Build 22928553** · Unofficial community mod
+Latest stable release: core **`0.11.0`** and Necromancer **`0.26.4`** ([release notes](https://github.com/Venompool888/wicked-unbound/releases/tag/v0.11.0)) · Supported game: **Steam public Build 22928553** · Unofficial community mod
 
 **The Necromancer is here.** Raise, revive and heal minions, 21 Boss summon runes, the Necromancy Codex, and minions that fight alongside you. See [Necromancer](#necromancer).
 
@@ -65,7 +65,7 @@ Supports multiplayer. When the surviving team members defeat a floor's Boss, tea
 - **Gesture commands.** Doing the Bestial Power gesture makes your Warrick cast its delayed area attack. Edit `UserData/NRFWNecromancyReactions.json` to change the reactions.
 - **Ghost look.** Minions turn pale ash-grey with black-green smoke and sparse green wisps, and no longer collect blood. Tune it or return to the stock look in `UserData/NRFWNecromancyLook.cfg`.
 
-**Getting the runes and the Codex.** Start the game once and quit, then set character names (case-insensitive) in the `[NRFWNecromancy]` section of `UserData/MelonPreferences.cfg`: `grant_character = "name"` gives a Tome of Healing and the three raise runes once per character; it is empty by default, so nothing is granted. The **Necromancy Codex** (since 0.25.0) is in the Fourth Crucible reward chest: offer at the fourth statue, defeat the Broken Vow and open the large chest that holds the unique weapon, once per character; this route needs the core installed as well. With the Necromancer alone, set `codex_auto_grant = true` and `boss_tome_character = "name"` to get one on entering the world. Buy the other Boss runes from Eleanor. The custom icons are in [`NRFWNecromancyBossRunes-icons.zip`](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWNecromancyBossRunes-icons.zip); extract it into `UserData`. Without it the runes use stock icons. Full settings are in the [plugin notes](src/Necromancy/README.md) (Chinese).
+**Getting the runes and the Codex.** Start the game once and quit, then set character names (case-insensitive) in the `[NRFWNecromancy]` section of `UserData/MelonPreferences.cfg`: `grant_character = "name"` gives a Tome of Healing and the three raise runes once per character; it is empty by default, so nothing is granted. The **Necromancy Codex** (since 0.25.0) is in the Fourth Crucible reward chest: offer at the fourth statue, defeat the Broken Vow and open the large chest that holds the unique weapon, once per character; this route needs the core installed as well. With the Necromancer alone, set `codex_auto_grant = true` and `boss_tome_character = "name"` to get one on entering the world. Buy the other Boss runes from Eleanor. The custom icons are in [`NRFWNecromancyBossRunes-icons.zip`](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWNecromancyBossRunes-icons.zip); extract it into `UserData`. Without it the runes use stock icons. Full settings are in the [plugin notes](src/Necromancy/README.md) (Chinese).
 
 **Before you play.** Single-player only; multiplayer may desync. Back up your saves before uninstalling: the custom Boss runes and the Codex are only known while the plugin is loaded, socketed Boss runes become empty slots without it, and unsold Boss runes on Eleanor's shelf are stored in the world save (loading without the plugin may fail; not verified). If you enter a world within 8 seconds of starting the game, Boss names, Codex parry and tome/codex socketing are off for that run; restart the game.
 
@@ -82,7 +82,7 @@ Download MelonLoader 0.7.3, then place `CrucibleUnlock.dll` and `NRFWBowgunAudio
 [![简体中文快速安装](media/install-quick-zh-CN.svg)](INSTALL-QUICK.zh-CN.md)
 [![English Quick Install](media/install-quick-en.svg)](INSTALL-QUICK.md)
 
-**[Screenshot guide (0.9.17, same steps)](https://venompool888.github.io/nrfw-second-crucible-unlock/en.html)** · [中文截图教程（0.9.17，安装步骤相同）](https://venompool888.github.io/nrfw-second-crucible-unlock/)
+**[Screenshot guide (0.9.17, same steps)](https://venompool888.github.io/wicked-unbound/en.html)** · [中文截图教程（0.9.17，安装步骤相同）](https://venompool888.github.io/wicked-unbound/)
 
 ## Compatibility and safety
 

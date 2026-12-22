@@ -44,4 +44,4 @@
 3. 先固定一个会失败的离线样本。优先复用原生行为，只替换设计需要的部分。
 4. 做逻辑、轨迹和重入回归，再按[本线验证](design.md#checks)提交。实机只由维护者操作。
 
-[挖掘线说明](../EXCAVATION-BRANCH.md) · [工单说明](../tickets/README.md) · [研究范围 T-198](../tickets/T-198.md) · [跨线技术知识库（`main`）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/main/docs/kb/README.md)
+[挖掘线说明](../EXCAVATION-BRANCH.md) · [工单说明](../tickets/README.md) · [研究范围 T-198](../tickets/T-198.md) · [跨线技术知识库（`main`）](https://github.com/Venompool888/wicked-unbound/blob/main/docs/kb/README.md)

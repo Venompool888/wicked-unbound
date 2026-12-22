@@ -13,7 +13,7 @@
 | 文档与说明 | 内容 |
 | --- | --- |
 | [玩家动作知识库](actions/README.md) | 新招式的输入、连段、蓄力、位移、投射物与反馈，附设计单和验收矩阵 |
-| [跨线技术知识库（`main`）](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/main/docs/kb/README.md) | IL2CPP/钩子、Quantum/资产注入、联机与存档隔离、多 Boss 与演播室管线 |
+| [跨线技术知识库（`main`）](https://github.com/Venompool888/wicked-unbound/blob/main/docs/kb/README.md) | IL2CPP/钩子、Quantum/资产注入、联机与存档隔离、多 Boss 与演播室管线 |
 | [第四试炼外部配置说明](FOURTH-TRIAL-CONFIG.md) | `UserData/NRFWFourthTrial.json` 自定义开局 Boss 与 `FourthTrialBossApi` 扩展接口 |
 
 ## 全部模块清单（3 核心 + 模式检查 + 18 挖掘扩展）

@@ -3,8 +3,8 @@
 
 [b][size=4]📖 图文安装教程 · Screenshot installation guide[/size][/b]
 [list]
-[*][b]简体中文：[/b][url=https://venompool888.github.io/nrfw-second-crucible-unlock/]https://venompool888.github.io/nrfw-second-crucible-unlock/[/url]
-[*][b]English:[/b][url=https://venompool888.github.io/nrfw-second-crucible-unlock/en.html]https://venompool888.github.io/nrfw-second-crucible-unlock/en.html[/url]
+[*][b]简体中文：[/b][url=https://venompool888.github.io/wicked-unbound/]https://venompool888.github.io/wicked-unbound/[/url]
+[*][b]English:[/b][url=https://venompool888.github.io/wicked-unbound/en.html]https://venompool888.github.io/wicked-unbound/en.html[/url]
 [/list]
 
 [quote][size=4][b]遵照教程，你甚至不需要下载n网这个压缩包。[/b][/size]
@@ -15,7 +15,7 @@
 [b][size=4]简体中文[/size][/b]
 
 [b]下载[/b]
-只需要 [url=https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.9.5/CrucibleUnlock.dll]CrucibleUnlock.dll[/url]（0.9.5），不需要解压。想要现成的配置，再下载 [url=https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.9.5/MelonPreferences.cfg]MelonPreferences.cfg[/url]。
+只需要 [url=https://github.com/Venompool888/wicked-unbound/releases/download/v0.9.5/CrucibleUnlock.dll]CrucibleUnlock.dll[/url]（0.9.5），不需要解压。想要现成的配置，再下载 [url=https://github.com/Venompool888/wicked-unbound/releases/download/v0.9.5/MelonPreferences.cfg]MelonPreferences.cfg[/url]。
 
 [b]安装[/b]
 1. 安装 MelonLoader 0.7.3。
@@ -45,14 +45,14 @@ repair_warrick_phase2_target = true[/code]
 2026-10-05 在 Steam public Build 22928553 上完成过一次九层完整流程，包含预期的七场 Boss 遭遇战、检查点与奖励房。这只是一个版本上的一次测试，其它游戏版本与反复重载场景未验证；版本守卫按精确版本设计，游戏更新后请等待适配版本。
 
 [b]源码[/b]
-[url=https://github.com/Venompool888/nrfw-second-crucible-unlock]GitHub 仓库[/url] —— 源码、构建说明、版本记录与代码许可。
+[url=https://github.com/Venompool888/wicked-unbound]GitHub 仓库[/url] —— 源码、构建说明、版本记录与代码许可。
 
 [line]
 
 [b][size=4]English[/size][/b]
 
 [b]Download[/b]
-You only need [url=https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.9.5/CrucibleUnlock.dll]CrucibleUnlock.dll[/url] (0.9.5); no extraction is needed. If you want the ready-made configuration as well, download [url=https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.9.5/MelonPreferences.cfg]MelonPreferences.cfg[/url].
+You only need [url=https://github.com/Venompool888/wicked-unbound/releases/download/v0.9.5/CrucibleUnlock.dll]CrucibleUnlock.dll[/url] (0.9.5); no extraction is needed. If you want the ready-made configuration as well, download [url=https://github.com/Venompool888/wicked-unbound/releases/download/v0.9.5/MelonPreferences.cfg]MelonPreferences.cfg[/url].
 
 [b]Install[/b]
 1. Install MelonLoader 0.7.3.
@@ -82,4 +82,4 @@ If that section does not exist yet, add the whole block to the end of the file; 
 One complete nine-floor run on 2026-10-05 on Steam public Build 22928553 matched the seven configured Boss encounters, the checkpoint, and the reward room. This is one tested run on one build; other game builds and repeated reload scenarios remain unverified. The build guard is intentionally exact, so wait for an updated mod after a game update.
 
 [b]Source[/b]
-[url=https://github.com/Venompool888/nrfw-second-crucible-unlock]GitHub repository[/url] — source, build instructions, version history, and code license.
+[url=https://github.com/Venompool888/wicked-unbound]GitHub repository[/url] — source, build instructions, version history, and code license.

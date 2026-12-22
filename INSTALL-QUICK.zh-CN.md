@@ -4,7 +4,7 @@
 
 适用于 Windows Steam 玩家。准备好官方游戏、浏览器和文件资源管理器。
 
-适用：**Steam public Build 22928553 · Mod 0.11.0 正式版**（含死灵法师 0.26.4）。离线构建和测试已通过；尚未实机试玩的部分见 [0.11.0 发布说明](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/tag/v0.11.0)。
+适用：**Steam public Build 22928553 · Mod 0.11.0 正式版**（含死灵法师 0.26.4）。离线构建和测试已通过；尚未实机试玩的部分见 [0.11.0 发布说明](https://github.com/Venompool888/wicked-unbound/releases/tag/v0.11.0)。
 
 ## 1 · 下载 MelonLoader
 
@@ -16,9 +16,9 @@
 
 ## 3 · 下载 Mod DLL
 
-从 GitHub 下载 [CrucibleUnlock.dll（0.11.0）](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/CrucibleUnlock.dll)和 [NRFWBowgunAudioSync.dll（0.3.3）](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWBowgunAudioSync.dll)，无需解压。完整弩枪输入和音效仍依赖独立的音频／输入组件。
+从 GitHub 下载 [CrucibleUnlock.dll（0.11.0）](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/CrucibleUnlock.dll)和 [NRFWBowgunAudioSync.dll（0.3.3）](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWBowgunAudioSync.dll)，无需解压。完整弩枪输入和音效仍依赖独立的音频／输入组件。
 
-想用死灵法师，再下载 [NRFWNecromancy.dll（0.26.4）](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWNecromancy.dll)，以及可选的[符文图标包](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWNecromancyBossRunes-icons.zip)。死灵法师不依赖前两个 DLL，可以单独装。
+想用死灵法师，再下载 [NRFWNecromancy.dll（0.26.4）](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWNecromancy.dll)，以及可选的[符文图标包](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWNecromancyBossRunes-icons.zip)。死灵法师不依赖前两个 DLL，可以单独装。
 
 ## 4 · 把 DLL 放进 Mods
 
@@ -28,7 +28,7 @@
 
 **死灵法师领取符文和法典：** 启动一次游戏再退出，在同一个文件的 `[NRFWNecromancy]` 区块里填 `grant_character = "角色名"`（发治疗宝典和三枚起尸符文，每个角色一次）。死灵法典在第四试炼的奖励箱里：第四座雕像献祭，打败背誓人，打开奖励房里出独特武器的大箱，每个角色能拿一次（需要同时装核心）；只装死灵法师的话，把 `codex_auto_grant` 设为 `true` 并填 `boss_tome_character = "角色名"`，进入世界时直接发一本。其余 Boss 符文到埃莉诺的附魔商店购买。死灵法师只支持单机；卸载前先备份存档。
 
-可选的 [`MelonPreferences.cfg` 示例](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.9.17/MelonPreferences.cfg)只包含 Crucible Unlock 设置，并非必需。不要用它覆盖已经存在的共享配置文件。
+可选的 [`MelonPreferences.cfg` 示例](https://github.com/Venompool888/wicked-unbound/releases/download/v0.9.17/MelonPreferences.cfg)只包含 Crucible Unlock 设置，并非必需。不要用它覆盖已经存在的共享配置文件。
 
 **完成。现在由你本人通过 Steam 启动游戏，前往试炼中心的第二个血盆体验第二试炼。**
 

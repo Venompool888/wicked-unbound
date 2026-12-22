@@ -1,4 +1,4 @@
-# 《恶意不息》Second Crucible（第二试炼）Mod
+# Wicked Unbound（挖掘线）：《恶意不息》内容复原与扩展 Mod
 
 [![Read in English](media/language-en.svg)](README.md)
 
@@ -9,9 +9,9 @@
 
 ![第二试炼：解锁与遭遇战修复，Build 22928553](media/header.png)
 
-**[下载 0.11.0 核心 DLL](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/CrucibleUnlock.dll)** · **[下载弩箭音效／输入组件（0.3.3）](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWBowgunAudioSync.dll)** · **[下载死灵法师（0.26.4）](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWNecromancy.dll)** · [0.11.0 快速安装](INSTALL-QUICK.zh-CN.md) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108)
+**[下载 0.11.0 核心 DLL](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/CrucibleUnlock.dll)** · **[下载弩箭音效／输入组件（0.3.3）](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWBowgunAudioSync.dll)** · **[下载死灵法师（0.26.4）](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWNecromancy.dll)** · [0.11.0 快速安装](INSTALL-QUICK.zh-CN.md) · [Nexus Mods](https://www.nexusmods.com/norestforthewicked/mods/108)
 
-最新正式版：核心 **`0.11.0`**、死灵法师 **`0.26.4`**（[发布说明](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/tag/v0.11.0)） · 支持 **Steam public Build 22928553** · 非官方社区 Mod
+最新正式版：核心 **`0.11.0`**、死灵法师 **`0.26.4`**（[发布说明](https://github.com/Venompool888/wicked-unbound/releases/tag/v0.11.0)） · 支持 **Steam public Build 22928553** · 非官方社区 Mod
 
 **死灵法师正式上线。** 起尸、复活、治疗随从，21 枚 Boss 召唤符文，死灵法典，以及会跟着你打的随从，详见[死灵法师](#死灵法师)。
 
@@ -65,7 +65,7 @@
 - **用表情指挥随从。** 做「凶残之力」表情时，你的沃里克会放延迟范围攻击。反应表可以自己改：`UserData/NRFWNecromancyReactions.json`。
 - **幽魂外观。** 随从变成暗灰苍白的尸身，带骨骼上的黑绿烟雾和零星幽绿鬼火，也不再积血。可在 `UserData/NRFWNecromancyLook.cfg` 里调整，或退回原版外观。
 
-**怎么拿到符文和法典。** 先启动一次游戏再退出，然后在 `UserData/MelonPreferences.cfg` 的 `[NRFWNecromancy]` 区块里填角色名（不区分大小写）：`grant_character = "角色名"` 发一本治疗宝典和三枚起尸符文，每个角色只发一次；默认是空的，也就是不发放。**死灵法典**（0.25.0 起）在第四试炼的奖励箱里：在第四座雕像献祭，打败背誓人，打开奖励房里出独特武器的那只大箱，每个角色能拿一次；这条路线需要同时装核心。只装死灵法师的话，把 `codex_auto_grant` 设为 `true` 并填 `boss_tome_character = "角色名"`，进入世界时直接发一本。其余 Boss 符文到埃莉诺的附魔商店购买。自定义图标在 [`NRFWNecromancyBossRunes-icons.zip`](https://github.com/Venompool888/nrfw-second-crucible-unlock/releases/download/v0.11.0/NRFWNecromancyBossRunes-icons.zip) 里，解压到 `UserData`；不放图标时符文显示原版图标。完整配置见[插件说明](src/Necromancy/README.md)。
+**怎么拿到符文和法典。** 先启动一次游戏再退出，然后在 `UserData/MelonPreferences.cfg` 的 `[NRFWNecromancy]` 区块里填角色名（不区分大小写）：`grant_character = "角色名"` 发一本治疗宝典和三枚起尸符文，每个角色只发一次；默认是空的，也就是不发放。**死灵法典**（0.25.0 起）在第四试炼的奖励箱里：在第四座雕像献祭，打败背誓人，打开奖励房里出独特武器的那只大箱，每个角色能拿一次；这条路线需要同时装核心。只装死灵法师的话，把 `codex_auto_grant` 设为 `true` 并填 `boss_tome_character = "角色名"`，进入世界时直接发一本。其余 Boss 符文到埃莉诺的附魔商店购买。自定义图标在 [`NRFWNecromancyBossRunes-icons.zip`](https://github.com/Venompool888/wicked-unbound/releases/download/v0.11.0/NRFWNecromancyBossRunes-icons.zip) 里，解压到 `UserData`；不放图标时符文显示原版图标。完整配置见[插件说明](src/Necromancy/README.md)。
 
 **使用前请注意。** 只支持单机，联机可能失步。卸载前先备份存档：自制的 Boss 符文和死灵法典只有插件在时游戏才认得，卸载后镶在武器上的 Boss 符文会变成空槽，埃莉诺货架上没卖掉的 Boss 符文也存在世界档里，插件不在时读档可能出错（尚未验证）。启动游戏后 8 秒内就进入世界的话，这一次 Boss 名字、法典弹反和宝典／法典镶嵌都不会生效，重开游戏即可。
 
@@ -82,7 +82,7 @@
 [![简体中文快速安装](media/install-quick-zh-CN.svg)](INSTALL-QUICK.zh-CN.md)
 [![English Quick Install](media/install-quick-en.svg)](INSTALL-QUICK.md)
 
-**[截图教程（0.9.17，安装步骤相同）](https://venompool888.github.io/nrfw-second-crucible-unlock/)** · [English screenshot guide (0.9.17, same steps)](https://venompool888.github.io/nrfw-second-crucible-unlock/en.html)
+**[截图教程（0.9.17，安装步骤相同）](https://venompool888.github.io/wicked-unbound/)** · [English screenshot guide (0.9.17, same steps)](https://venompool888.github.io/wicked-unbound/en.html)
 
 ## 兼容性与安全说明
 

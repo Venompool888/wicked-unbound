@@ -3,31 +3,31 @@
 <!-- nrfw:github-board excavation -->
 <!-- nrfw:legacy-board 867ff5a62b97c70e0bed9a78d1a3a49d2c07f6cf -->
 
-本页是 excavation 的实时工单入口。GitHub 的归属线、唯一阶段标签与 open/closed 状态是当前阶段来源。工单文件保留决定与证据；[切换前的手工看板](https://github.com/Venompool888/nrfw-second-crucible-unlock/blob/867ff5a62b97c70e0bed9a78d1a3a49d2c07f6cf/docs/tickets/BOARD.md)只供追溯。
+本页是 excavation 的实时工单入口。GitHub 的归属线、唯一阶段标签与 open/closed 状态是当前阶段来源。工单文件保留决定与证据；[切换前的手工看板](https://github.com/Venompool888/wicked-unbound/blob/867ff5a62b97c70e0bed9a78d1a3a49d2c07f6cf/docs/tickets/BOARD.md)只供追溯。
 
 ## 本线总览
 
-[全部开放](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen) · [全部已关闭](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed)
+[全部开放](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen) · [全部已关闭](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed)
 
 ## 按阶段查看
 
 | 阶段 | 实时筛选 |
 |---|---|
-| 待审批 | [当前](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%AE%A1%E6%89%B9%22) |
-| 待做 | [当前](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%81%9A%22) |
-| 进行中 | [当前](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E8%BF%9B%E8%A1%8C%E4%B8%AD%22) |
-| 待合入 | [当前](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%90%88%E5%85%A5%22) |
-| 待试玩验证 | [当前](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E8%AF%95%E7%8E%A9%E9%AA%8C%E8%AF%81%22) · [历史已关闭](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20label%3A%22%E5%BE%85%E8%AF%95%E7%8E%A9%E9%AA%8C%E8%AF%81%22) |
-| 已验证 | [当前](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20label%3A%22%E5%B7%B2%E9%AA%8C%E8%AF%81%22) |
-| 搁置 | [当前](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E6%90%81%E7%BD%AE%22) |
+| 待审批 | [当前](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%AE%A1%E6%89%B9%22) |
+| 待做 | [当前](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%81%9A%22) |
+| 进行中 | [当前](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E8%BF%9B%E8%A1%8C%E4%B8%AD%22) |
+| 待合入 | [当前](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%90%88%E5%85%A5%22) |
+| 待试玩验证 | [当前](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E8%AF%95%E7%8E%A9%E9%AA%8C%E8%AF%81%22) · [历史已关闭](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20label%3A%22%E5%BE%85%E8%AF%95%E7%8E%A9%E9%AA%8C%E8%AF%81%22) |
+| 已验证 | [当前](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20label%3A%22%E5%B7%B2%E9%AA%8C%E8%AF%81%22) |
+| 搁置 | [当前](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E6%90%81%E7%BD%AE%22) |
 
-`待决定` 是可叠加的辅助标签，[查看本线待决定](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%86%B3%E5%AE%9A%22)；它不能代替阶段标签。阶段标签每单只保留一个。`待试玩验证` 表示已合入本线、仍需按判据核对；`已验证` 对应已关闭。
+`待决定` 是可叠加的辅助标签，[查看本线待决定](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E5%86%B3%E5%AE%9A%22)；它不能代替阶段标签。阶段标签每单只保留一个。`待试玩验证` 表示已合入本线、仍需按判据核对；`已验证` 对应已关闭。
 
 ## 待核对与历史补标
 
-- [显式待核对](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E6%A0%B8%E5%AF%B9%22) · [已关闭待核对](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20label%3A%22%E5%BE%85%E6%A0%B8%E5%AF%B9%22)：包括已关闭但尚无验收证据的历史工单。
-- [缺少全部阶段标签](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20-label%3A%22%E5%BE%85%E5%AE%A1%E6%89%B9%22%20-label%3A%22%E5%BE%85%E5%81%9A%22%20-label%3A%22%E8%BF%9B%E8%A1%8C%E4%B8%AD%22%20-label%3A%22%E5%BE%85%E5%90%88%E5%85%A5%22%20-label%3A%22%E5%BE%85%E8%AF%95%E7%8E%A9%E9%AA%8C%E8%AF%81%22%20-label%3A%22%E5%B7%B2%E9%AA%8C%E8%AF%81%22%20-label%3A%22%E6%90%81%E7%BD%AE%22%20-label%3A%22%E5%BE%85%E6%A0%B8%E5%AF%B9%22)：尚未补阶段的开放工单；先核对 issue、工单文件与合入记录，再补唯一阶段标签。
-- [已关闭但未标已验证](https://github.com/Venompool888/nrfw-second-crucible-unlock/issues?q=repo%3AVenompool888%2Fnrfw-second-crucible-unlock%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20-label%3A%22%E5%B7%B2%E9%AA%8C%E8%AF%81%22)：历史状态不一致，逐单核对，不能只因 closed 就推定试玩通过。
+- [显式待核对](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20label%3A%22%E5%BE%85%E6%A0%B8%E5%AF%B9%22) · [已关闭待核对](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20label%3A%22%E5%BE%85%E6%A0%B8%E5%AF%B9%22)：包括已关闭但尚无验收证据的历史工单。
+- [缺少全部阶段标签](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aopen%20-label%3A%22%E5%BE%85%E5%AE%A1%E6%89%B9%22%20-label%3A%22%E5%BE%85%E5%81%9A%22%20-label%3A%22%E8%BF%9B%E8%A1%8C%E4%B8%AD%22%20-label%3A%22%E5%BE%85%E5%90%88%E5%85%A5%22%20-label%3A%22%E5%BE%85%E8%AF%95%E7%8E%A9%E9%AA%8C%E8%AF%81%22%20-label%3A%22%E5%B7%B2%E9%AA%8C%E8%AF%81%22%20-label%3A%22%E6%90%81%E7%BD%AE%22%20-label%3A%22%E5%BE%85%E6%A0%B8%E5%AF%B9%22)：尚未补阶段的开放工单；先核对 issue、工单文件与合入记录，再补唯一阶段标签。
+- [已关闭但未标已验证](https://github.com/Venompool888/wicked-unbound/issues?q=repo%3AVenompool888%2Fwicked-unbound%20is%3Aissue%20label%3A%22line%3Aexcavation%22%20is%3Aclosed%20-label%3A%22%E5%B7%B2%E9%AA%8C%E8%AF%81%22)：历史状态不一致，逐单核对，不能只因 closed 就推定试玩通过。
 
 缺归属线标签的历史单不会进入本线筛选，应先按工单事实补 `line:*`，不凭旧看板猜测。
 
